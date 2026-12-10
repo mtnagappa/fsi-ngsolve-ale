@@ -39,10 +39,20 @@ The tip deformation changes by less than 0.2 %, so the solution is mesh-independ
 | Case | ρ_f | ρ_s | Behaviour | Max. tip displacement |
 |---|---|---|---|---|
 | 1 | 1000 | 1000 | Steady deflection | ≈ 0.11 |
+
+https://github.com/user-attachments/assets/2e5734c5-7e4c-44ac-bfb0-8ba357d18f46
+
+
 | 2 | 100 | 10 000 | Oscillation | ≈ 0.029 (t ≈ 1.3) |
+
+
+https://github.com/user-attachments/assets/0cc38fe3-4703-4bc2-b1bc-7722dd2785cb
+
+
 | 3 | 10 000 | 100 | Large deformation, diverges at t ≈ 1.6 | ≈ 0.19 |
 
-![Case 1 velocity](images/case1_velocity.png)
+![Case 1 velocity]
+
 
 A heavy solid in a light fluid oscillates. A light solid in a dense fluid deforms strongly and is the hardest case numerically (added-mass effect).
 
